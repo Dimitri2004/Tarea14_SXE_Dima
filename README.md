@@ -21,8 +21,10 @@ La sentencia esta aarte porqu la oculto pero seria algo como esto:
 ![Captura desde 2025-11-25 08-40-24.png](Captura%20desde%202025-11-25%2008-40-24.png)
 
 ## tarea5 
+Tabla de proveedores
 ![Captura desde 2025-11-25 08-42-20.png](Captura%20desde%202025-11-25%2008-42-20.png)
 ## tarea6
+Listado de Empresas cliente
 ![Captura desde 2025-11-25 08-43-52.png](Captura%20desde%202025-11-25%2008-43-52.png)
 ## tarea7
 ![Captura desde 2025-11-25 08-46-07.png](Captura%20desde%202025-11-25%2008-46-07.png)
