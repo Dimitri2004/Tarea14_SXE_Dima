@@ -13,7 +13,8 @@ Explicado en  [tarea1](#tarea1)
 ![Captura desde 2025-11-25 08-28-42.png](Captura%20desde%202025-11-25%2008-28-42.png)
 
 ## tarea3
-![Captura desde 2025-11-25 08-33-57.png](Captura%20desde%202025-11-25%2008-33-57.png)
+Si vamos a la s herramientas a mano izquiersa las que estan cerca de 'Dashboard' y seleccionamos la que parece una tabla se nos generara un script select donde podemos modificar para que salgan segun nuestras preferencias
+![Captura desde 2025-11-25 08-34-52.png](Captura%20desde%202025-11-25%2008-34-52.png)
 ## tarea4
 
 ## tarea5
