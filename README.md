@@ -9,10 +9,11 @@ Tambien  podemos crearla con Alt+shift+n
 ![Captura desde 2025-11-25 08-58-16.png](Captura%20desde%202025-11-25%2008-58-16.png)
 
 ## tarea2
+Explicado en  [tarea1](#tarea1)
 ![Captura desde 2025-11-25 08-28-42.png](Captura%20desde%202025-11-25%2008-28-42.png)
 
 ## tarea3
-
+![Captura desde 2025-11-25 08-33-57.png](Captura%20desde%202025-11-25%2008-33-57.png)
 ## tarea4
 
 ## tarea5
