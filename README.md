@@ -16,8 +16,11 @@ Explicado en  [tarea1](#tarea1)
 Si vamos a la s herramientas a mano izquiersa las que estan cerca de 'Dashboard' y seleccionamos la que parece una tabla se nos generara un script select donde podemos modificar para que salgan segun nuestras preferencias
 ![Captura desde 2025-11-25 08-34-52.png](Captura%20desde%202025-11-25%2008-34-52.png)
 ## tarea4
+La sentencia esta aarte porqu la oculto pero seria algo como esto:
+![Captura desde 2025-11-25 09-17-07.png](Captura%20desde%202025-11-25%2009-17-07.png)
+![Captura desde 2025-11-25 08-40-24.png](Captura%20desde%202025-11-25%2008-40-24.png)
 
-## tarea5
+## tarea5 
 
 ## tarea6
 
