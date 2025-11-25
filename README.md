@@ -27,6 +27,7 @@ Tabla de proveedores
 Listado de Empresas cliente
 ![Captura desde 2025-11-25 08-43-52.png](Captura%20desde%202025-11-25%2008-43-52.png)
 ## tarea7
+Secuencia que actualice el correo por otro dado (@bilbao.bizkaia.eus)
 ![Captura desde 2025-11-25 08-46-07.png](Captura%20desde%202025-11-25%2008-46-07.png)
 
 
