@@ -33,4 +33,4 @@ Secuencia que actualice el correo por otro dado (@bilbao.bizkaia.eus)
 
 ## Se puede ver el registro de scripts ejecutados
 Si vamos a un cript en la parte superior aparece la palabra Query y Query history
-alli es donde podemos ver lo que hicimos
+alli es donde podemos ver lo que hicimos y ver donde fallaron las sentencias
